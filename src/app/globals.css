@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --color-gold: #b8986a;
+  --color-gold-light: #d4b88a;
+  --color-gold-dark: #9a7d55;
+  --color-stone-50: #fafaf9;
+  --color-stone-900: #1c1917;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  color: #1c1917;
+  background: #ffffff;
+}
+
+input,
+select,
+textarea {
+  outline: none;
+}
